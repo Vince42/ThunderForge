@@ -4,7 +4,7 @@ ThunderForge publishes add-ons for Thunderbird.
 
 ## Add-ons
 
-- [Compose Keys](Compose-Keys/) provides keyboard shortcuts for the compose toolbar, saving attachments, and formatting HTML messages. [Download version 0.1.16](https://github.com/Vince42/ThunderForge/raw/refs/heads/main/Compose-Keys/compose-keys-0.1.16.xpi).
+- [Compose Keys](Compose-Keys/) provides keyboard shortcuts for the compose toolbar, saving attachments, and formatting HTML messages. [Download version 0.1.17](https://github.com/Vince42/ThunderForge/raw/refs/heads/main/Compose-Keys/compose-keys-0.1.17.xpi).
 
 ## Support
 
