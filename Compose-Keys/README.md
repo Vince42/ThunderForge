@@ -4,6 +4,12 @@ Keyboard shortcuts for the compose toolbar, Thunderbird’s native attachment sa
 
 [Download Compose Keys 0.1.17](https://github.com/Vince42/ThunderForge/raw/refs/heads/main/Compose-Keys/compose-keys-0.1.17.xpi) · [SHA-256 checksum](https://github.com/Vince42/ThunderForge/raw/refs/heads/main/Compose-Keys/compose-keys-0.1.17.xpi.sha256)
 
+[All ThunderForge add-ons](../README.md#add-ons)
+
+## Why Compose Keys exists
+
+Compose Keys keeps common actions within a keyboard workflow. It lets you format a draft, activate a visible toolbar control, or open the attachment dialog without reaching for the mouse. The actions use Thunderbird’s editor and native file dialog.
+
 ## Install
 
 1. Download `compose-keys-0.1.17.xpi`.
@@ -40,3 +46,7 @@ The code and keyboard icon are available under the [MIT license](LICENSE). Copyr
 ## Previous release
 
 [Download Compose Keys 0.1.16](https://github.com/Vince42/ThunderForge/raw/refs/heads/main/Compose-Keys/compose-keys-0.1.16.xpi) · [SHA-256 checksum](https://github.com/Vince42/ThunderForge/raw/refs/heads/main/Compose-Keys/compose-keys-0.1.16.xpi.sha256)
+
+## Support
+
+Include the Compose Keys version, your Thunderbird version and operating system, and the shortcut or toolbar control involved. [Report an issue or request a feature](https://github.com/Vince42/ThunderForge/issues)
