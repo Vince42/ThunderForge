@@ -2,7 +2,7 @@
 
 Open, edit, validate and activate server-side Sieve scripts over ManageSieve. Review routing suggestions from messages and run server-side refiltering where the mail server provides the required service.
 
-[Download 0.3.1](https://github.com/Vince42/ThunderForge/raw/refs/heads/main/Sieve-Manager/sieve-manager-0.3.1.xpi) · [Package checksum](sieve-manager-0.3.1.xpi.sha256) · [All ThunderForge add-ons](../README.md#add-ons)
+[Download 0.3.5](https://github.com/Vince42/ThunderForge/raw/refs/heads/main/Sieve-Manager/sieve-manager-0.3.5.xpi) · [Package checksum](sieve-manager-0.3.5.xpi.sha256) · [All ThunderForge add-ons](../README.md#add-ons)
 
 ## Install
 
@@ -23,9 +23,9 @@ Edits in the open editor are held in memory while you work. ManageSieve credenti
 
 ## Use messages to review rules
 
-Select one or more messages and use the Sieve Manager context menu to trace processing or request a routing rule proposal. The proposal looks for repeat patterns in recipients and senders and compatible lists in the active scripts. Review the proposed value and destination, choose another candidate, or open the editor. Saving a proposal updates the server script only after confirmation and validation.
+Select one or more messages and choose **Suggest a routing rule** from the message context menu. The dialog shows the sender, subject and available original delivery address. It uses recurring header values and can use earlier filing in the same IMAP account to suggest extending a compatible list in an active script. A sender-domain proposal requires messages from different addresses in that domain filed in the same folder. Review the proposed value and destination before saving. The server validates the confirmed change.
 
-The trace is an inspection tool. Refiltering selected messages, a folder, or the Inbox after a confirmed rule save is performed by the mail server. That action requires a server configured with the compatible refilter service and an explicitly mapped mailbox. ManageSieve editing works with the ManageSieve service alone.
+The trace is an inspection tool. Refiltering selected messages, an entire folder or the Inbox uses the mail server's active rules. A saved suggestion offers a server preview in the same dialog. If an existing list already covers the selection, you can refilter the covered messages directly from the suggestion. Refiltering requires a compatible service on the mail server and a matching mailbox connection. ManageSieve editing works with the ManageSieve service alone.
 
 ## Permissions and source
 
@@ -33,7 +33,7 @@ Native Thunderbird access supplies the ManageSieve transport and access to Thund
 
 Sieve Manager is distributed under the GNU Affero General Public License version 3. The corresponding source for this exact version includes the extension, the WebAssembly engine, vendored dependencies and build instructions. [License](COPYING.txt)
 
-[Corresponding source for 0.3.1](https://github.com/Vince42/ThunderForge/raw/refs/heads/main/Sieve-Manager/sieve-manager-0.3.1-source.zip) · [Source checksum](sieve-manager-0.3.1-source.zip.sha256)
+[Corresponding source for 0.3.5](https://github.com/Vince42/ThunderForge/raw/refs/heads/main/Sieve-Manager/sieve-manager-0.3.5-source.zip) · [Source checksum](sieve-manager-0.3.5-source.zip.sha256)
 
 ## Support
 

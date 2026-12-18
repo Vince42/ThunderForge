@@ -2,7 +2,7 @@
 
 Organize many sending identities, find them by email address, and use recipient rules and reply context to choose the right From address. Review sending decisions and optionally check OpenPGP keys.
 
-[Download 0.3.18](https://github.com/Vince42/ThunderForge/raw/refs/heads/main/Identity-Manager/identity-manager-0.3.18.xpi) · [Package checksum](identity-manager-0.3.18.xpi.sha256) · [All ThunderForge add-ons](../README.md#add-ons)
+[Download 0.3.20](https://github.com/Vince42/ThunderForge/raw/refs/heads/main/Identity-Manager/identity-manager-0.3.20.xpi) · [Package checksum](identity-manager-0.3.20.xpi.sha256) · [All ThunderForge add-ons](../README.md#add-ons)
 
 ## Install
 
@@ -23,6 +23,8 @@ Use favorites for regular identities and retire identities you want to keep out 
 Use **Search identities…** from the From menu or the **Search and choose an identity** shortcut while writing. You can assign identities to shortcut slots. Define fixed sender rules for particular recipients, domains or recipient groups, or allow multiple identities for a recipient.
 
 For replies and forwards, the add-on considers the original message and its delivery information. A supported reply retains its recognized receiving identity. When you reply to or forward a sent message, its original sending identity takes precedence when available. If an address is new, the add-on can offer to save an identity and its signature. When sending, confirmations show the effective sender and may offer to remember the recipient choice.
+
+In the sending confirmation, open **Other identities** to change the sender. **Previously used identities** lists the addresses you have already sent from to the recipient, with message counts from Sent history. The remaining active identities appear below, and the search covers both groups.
 
 ## OpenPGP and data
 
